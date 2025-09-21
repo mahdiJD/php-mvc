@@ -1,0 +1,1 @@
+document.getElementById("title").innerHTML = "Text changed to Homepage";
